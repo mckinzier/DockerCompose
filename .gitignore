@@ -49,3 +49,7 @@ logs/
 # Temporary files
 *.tmp
 *.temp
+# Test coverage reports
+coverage/
+backend/coverage/
+frontend/coverage/
